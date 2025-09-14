@@ -1,4 +1,4 @@
--- STEP 1: Create Database
+--  Create Database
 
 CREATE DATABASE IF NOT EXISTS Retail_business;
 USE Retail_business;
